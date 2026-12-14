@@ -108,7 +108,7 @@ body{
     flex: 1;
     background-color: red;
 }
-#ireland-flag{
+.ireland-flag{
     width: 100%;
     height: 160px;
     display: flex;
@@ -123,8 +123,27 @@ body{
     flex: 1;
     background-color: white;
 }
-.srtipe-orange{
+.stripe-orange{
     flex: 1;
     background-color: orange;
+}
+.belgium-flag{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.stripe-black{
+    flex: 1;
+    background-color: black;
+}
+.stripe-yellow{
+    flex: 1;
+    background-color: yellow;
+}
+.stripe-red2{
+    flex: 1;
+    background-color: red;
 }
 

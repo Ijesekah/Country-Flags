@@ -31,11 +31,11 @@ body{
     border-radius: 8px;
     overflow: hidden;
 }
-.stripe-green{
+.stripe-green1{
     flex: 1;
     background: #008741;
 }
-.stripe-white{
+.stripe-white1{
     flex: 1;
     background-color: white;
 }
@@ -54,3 +54,77 @@ body{
     width: 80px;
     height:80px
 }
+.bangladesh-flag{
+    background-color: #008741;
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}    
+.bangladesh-circle{
+    background-color: red;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+}
+.france-flag{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.stripe-blue{
+    flex: 1;
+    background-color: blue;
+}
+.stripe-white2{
+    flex: 1;
+    background-color: white;
+}
+.stripe-red{
+    flex: 1;
+    background-color: red;
+}
+.italy-flag{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.stripe-green2{
+    flex: 1;
+    background-color: #008741;
+}
+.stripe-white3{
+    flex: 1;
+    background-color: white;
+}
+.stripe-red{
+    flex: 1;
+    background-color: red;
+}
+#ireland-flag{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.stripe-green3{
+    flex: 1;
+    background-color: #008741;
+}
+.stripe-white4{
+    flex: 1;
+    background-color: white;
+}
+.srtipe-orange{
+    flex: 1;
+    background-color: orange;
+}
+

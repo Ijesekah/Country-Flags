@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{ 
+    background-color: pink;
+}
+#flag-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 0 auto;
+}
+#flag-card{
+    background-color: white;
+    width: 300px;
+    margin: 35px auto;
+    padding: 0;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#flag-card:hover{
+    transform: scale(1.325);
+}
+.nigeria-flag{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.stripe-green{
+    flex: 1;
+    background: #008741;
+}
+.stripe-white{
+    flex: 1;
+    background-color: white;
+}
+.japan-flag{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+.japan-circle{
+    background: red;
+    border-radius: 50%;
+    width: 80px;
+    height:80px
+}
